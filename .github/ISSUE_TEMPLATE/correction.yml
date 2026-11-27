@@ -1,0 +1,16 @@
+name: 补充或纠正条目
+description: 补原文、修正日期或身份、报告失效链接及提交独立回应
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: 现有记录链接或标题
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 建议补充或修改的内容
+      description: 请附公开证据链接。失效链接请注明对应地址。
+    validations:
+      required: true

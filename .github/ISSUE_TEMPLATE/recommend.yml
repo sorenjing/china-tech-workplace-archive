@@ -1,0 +1,21 @@
+name: 推荐文章
+description: 提交一篇员工自述、离职复盘、公开信或独立回应
+body:
+  - type: input
+    id: article
+    attributes:
+      label: 文章标题与涉及公司
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: 公开来源链接
+      description: 优先提供原帖。只有存档、截图出处或报道时，也可提交链接并说明来源类型。
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 可补充的信息
+      description: 首发日期与依据、作者公开署名、业务线、文章简介或回应链接。
